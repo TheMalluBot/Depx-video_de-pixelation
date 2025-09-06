@@ -1,0 +1,36 @@
+# Core GUI
+PyQt5==5.15.10
+
+# Image processing
+Pillow==10.4.0
+opencv-python==4.8.1.78
+numpy==1.24.3
+
+# Deep Learning Framework
+# For CPU-only installation:
+torch==2.3.1
+torchvision==0.18.1
+
+# For CUDA 11.8 (GPU support), use:
+# torch==2.3.1+cu118
+# torchvision==0.18.1+cu118
+# Install with: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# For CUDA 12.1 (GPU support), use:
+# torch==2.3.1+cu121
+# torchvision==0.18.1+cu121
+# Install with: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+# Additional dependencies for enhanced features
+scipy==1.11.4  # For advanced signal processing
+scikit-image==0.22.0  # For image quality metrics
+
+# Optional dependencies for development
+# matplotlib==3.8.2  # For visualization during development
+# jupyter==1.0.0  # For interactive development
+
+# Notes:
+# - ffmpeg is required as a system dependency and must be available on PATH or in ffmpeg_bin/
+# - For GPU acceleration, install CUDA-enabled PyTorch following instructions above
+# - OpenCV requires Visual C++ redistributables on Windows
+# - If packaging with PyInstaller, ensure appropriate hiddenimports for all modules
